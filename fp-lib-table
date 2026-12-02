@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "cutsom") (type "KiCad") (uri "${KIPRJMOD}/cutsom.pretty") (options "") (descr ""))
+)
