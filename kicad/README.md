@@ -1,7 +1,7 @@
 # KiCAD
 ## License
 
-This project is licensed under the MIT License (see `LICENSE`).
+This project is licensed under the MIT License (see `LICENSE.md`).
 
 **Exception:** the ESP32-S3-WROOM-1 footprint in `kicad/custom.pretty/` is
 modified from the official KiCad footprint library and is licensed under
