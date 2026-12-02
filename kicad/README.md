@@ -1,1 +1,1 @@
-# Mini-Console
+# KiCAD
