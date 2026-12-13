@@ -3,8 +3,8 @@
 
 This project is licensed under the MIT License (see `LICENSE.md`).
 
-> **Note:** Rev A (V1.0) was never built or tested and has been superseded
-> by Rev B (V2.0). Use the current files only.
+> **Note:** V1.0 was never built or tested and has been superseded
+> by V2.0. Use the current files only.
 
 **Exception:** the ESP32-S3-WROOM-1 footprint in `kicad/cutsom.pretty/` is
 modified from the official KiCad footprint library and is licensed under
