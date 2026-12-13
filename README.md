@@ -4,8 +4,10 @@ A small handheld game console built around the ESP32-S3, with a 0.96" OLED,
 a D-pad, A/B/Start/Select buttons and a buzzer, powered over USB-C.
 Designed in KiCad 10 as a PCB design learning project.
 
-<!-- Add a 3D render here: 3D Viewer → File → Export Current View as PNG -->
-<!-- ![Mini Console render](docs/render.png) -->
+<p align="center">
+  <img src="docs/render_front.png" width="49%" alt="Front">
+  <img src="docs/render_back.png" width="49%" alt="Back">
+</p>
 
 ## Status
 
