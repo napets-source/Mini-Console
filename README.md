@@ -5,7 +5,7 @@ a D-pad, A/B/Start/Select buttons and a buzzer, powered over USB-C.
 Designed in KiCad 10 as a PCB design learning project.
 
 <p align="center">
-  <img src="docs/render.png" width="100%" alt="Render">
+  <img src="docs/render.png" width="100%" alt="Mini Console PCB, front and back">
 </p>
 
 ## Status
