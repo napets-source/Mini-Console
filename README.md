@@ -8,6 +8,8 @@ Designed in KiCad 10 as a PCB design learning project.
   <img src="docs/render.png" width="100%" alt="Mini Console PCB, front and back">
 </p>
 
+> The image above is v2.0 - which has since been updated, use as a reference only.
+
 ## Status
 
 | Version | Status |
