@@ -8,16 +8,31 @@ Designed in KiCad 10 as a PCB design learning project.
   <img src="docs/render.png" width="100%" alt="Mini Console PCB, front and back">
 </p>
 
-> The image above is v2.0 - which has since been updated, use as a reference only.
+> The render above shows V2.0. The current version (V2.1) has small changes,
+> so use the image as a reference only.
 
 ## Status
 
 | Version | Status |
 |---|---|
-| **V2.0** | Current design. Not yet manufactured. |
+| **V2.1** | Current design. Not yet manufactured. |
+| V2.0 | Never ordered. Superseded by V2.1. |
 | V1.0 | Never built or tested. Superseded by V2.0. |
 
 Firmware and a 3D-printed case are planned.
+
+## Changelog
+
+**V2.1**
+- Added an exposed pad on the back of the ESP32's ground pad, so it can be
+  hand-soldered from underneath
+- Mounting holes added to the schematic, with round copper clearance around them
+- Tighter routing for better ground fill
+
+**V2.0**
+- Bigger board (80 × 120 mm) with room under the Wi-Fi antenna
+- AP7361C 1 A regulator, extra decoupling, pull-ups on all buttons
+- Ground fill on both layers with stitching vias
 
 ## Features
 
@@ -64,7 +79,7 @@ them. If yours doesn't, it won't work without adding 4.7 kΩ pull-ups.
 ## Parts
 
 SMD parts (with LCSC part numbers) are listed in
-`kicad/production/v2/MC-G1.0-v2.0_bom.csv`.
+`kicad/production/v2.1/MC-G1.0-v2.1_bom.csv`.
 
 Hand-soldered through-hole parts:
 
@@ -85,7 +100,7 @@ hold **Boot**, tap **Reset**, then release **Boot** and upload again.
 ## Repo layout
 
 - `kicad/`: schematic, PCB, custom footprints
-- `kicad/production/v2/`: Gerbers, BOM and position files for ordering
+- `kicad/production/v2.1/`: Gerbers, BOM and position files for ordering
 
 ## License
 
